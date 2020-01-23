@@ -17,20 +17,22 @@
 **Цели моделирования**: Демонстрация увеличения скорости сортировки и уменьшение рабочей нагрузки на сервер SQL.
 
 # Контекстная диаграмма А0 "Сортировка и обработка данных":
-<br> ![none](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/1a0.png)
+<br> ![none](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/2a0.png)
 # Декомпозиция блока А0 "Сортировка и обработка данных":
-<br> ![none](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/1a01.png)
+<br> ![none](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/2a01.png)
 # Декомпозиция блока А1 "Поставить задачу":
-<br> ![none](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/1a1.png)
+<br> ![none](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/2a1.png)
 
 <br> **Определение основных средств автоматизации**:
 <br> <li> Определение конфигурации технических средств - ПК.
 <br> <li> Определение конфигурации программных средств - одноуровневая.
 <br> <li> Определение допустимых видов хранилищ и их размещения - память устройства.
 # Декомпозиция блока А3 "Обработка и сортировка данных" в IDEF0:
-<br> ![none](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/1a3.png)
+<br> ![none](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/2a3.png)
 # Декомпозиция блока А32 "Выполнение модуля перераспределения ресурсов sql сервера" в DFD:
-<br> ![none](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/1a32.png)
+<br> ![none](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/2a32.png)
+# Декомпозиция блока А4 "Контроль" в DFD:
+<br> ![none](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/2a4.png)
 
 [Файл развёрнутой модели](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/Furkat.rsf)
 
