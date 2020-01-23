@@ -37,18 +37,18 @@
 
 # ER-Диаграмма (диаграммы классов без атрибутов) для всех потоков
 <br> ![none](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/PotokER.png)
-<br> [UML-код диаграммы прецедентов](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/PotokER.txt)
+<br> [UML-код диаграммы потоков](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/PotokER.txt)
 # ER-Диаграмма (диаграммы классов без атрибутов) для всех ролей
 <br> ![none](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/RoleER.png)
-<br> [UML-код диаграммы прецедентов](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/RolER.txt)
+<br> [UML-код диаграммы ролей](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/RolER.txt)
 # ER-Диаграмма (диаграммы классов без атрибутов) для всех модулей
 <br> ![none](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/ModuleER.png)
-<br> [UML-код диаграммы прецедентов](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/ModuleER.txt)
+<br> [UML-код диаграммы модулей](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/ModuleER.txt)
 # Расчетная часть
-<br> Определение числовых показателей для трудозатрат на разработку программных средств
+<br> # Определение числовых показателей для трудозатрат на разработку программных средств
 <br> **Расчет невыровненных функциональных точек**:
-Определение числовых показателей для трудозатрат на разработку программных средств:
-Методом FPA/IFPUG
+<br> **Определение числовых показателей для трудозатрат на разработку программных средств**:
+**Методом FPA/IFPUG**
 Расчеты, выполненные первым методом FPA IFPUG, позволяют оценить сложность требуемых для создания информационной системы программных средств в x выровненных функциональных точек, а объем программного кода на языках программирования высокого уровня – x строк кода.
-Методом COCOMO II
+**Методом COCOMO II**
 Расчеты, выполненные вторым методом COCOMO II, позволяют оценить общие трудозатраты проекта разработки программных средств в x человеко-месяцев, а ожидаемую продолжительность проекта, создаваемого с нуля – в x месяцев. Решением этого ограничения является то, что проект находится в разработке с сентября этого года, а значит будет выполнен вовремя.
