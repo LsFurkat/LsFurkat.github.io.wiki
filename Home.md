@@ -19,7 +19,7 @@
 # Контекстная диаграмма А0 "Сортировка и обработка данных":
 <br> ![none](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/2a0.png)
 # Декомпозиция блока А0 "Сортировка и обработка данных":
-<br> ![none](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/2a01.png)
+<br> ![none](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/3a01.png)
 # Декомпозиция блока А1 "Поставить задачу":
 <br> ![none](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/2a1.png)
 
@@ -30,7 +30,7 @@
 # Декомпозиция блока А3 "Обработка и сортировка данных" в IDEF0:
 <br> ![none](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/2a3.png)
 # Декомпозиция блока А32 "Выполнение модуля перераспределения ресурсов sql сервера" в DFD:
-<br> ![none](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/2a32.png)
+<br> ![none](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/3a32.png)
 # Декомпозиция блока А4 "Контроль" в DFD:
 <br> ![none](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/2a4.png)
 
