@@ -22,7 +22,7 @@
 **Цели моделирования**: Демонстрация увеличения скорости сортировки и уменьшение рабочей нагрузки на сервер SQL.
 
 Контекстная диаграмма А0 "Сортировка и обработка данных":
-<br> ![none](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/a0.png)
+<br> ![none](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/A0.png)
 Декомпозиция блока А0 "Предварительный расчёт стоимости":
 <br> ![none](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/a01.png)
 Декомпозиция блока А1 "Поставить задачу":
