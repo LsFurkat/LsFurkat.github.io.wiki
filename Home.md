@@ -19,7 +19,7 @@
 # Контекстная диаграмма А0 "Сортировка и обработка данных":
 <br> ![none](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/a0.png)
 # Декомпозиция блока А0 "Предварительный расчёт стоимости":
-<br> ![none](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/a01.png)
+<br> ![none](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/A01.png)
 # Декомпозиция блока А1 "Поставить задачу":
 <br> ![none](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/A1.png)
 
