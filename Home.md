@@ -21,7 +21,7 @@
 # Декомпозиция блока А0 "Предварительный расчёт стоимости":
 <br> ![none](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/a01.png)
 # Декомпозиция блока А1 "Поставить задачу":
-<br> ![none](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/a1.png)
+<br> ![none](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/A1.png)
 
 <br> **Определение основных средств автоматизации**:
 <br> <li> Определение конфигурации технических средств - ПК.
