@@ -35,8 +35,8 @@
 [Файл развёрнутой модели](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/Furkat.rsf)
 
 # ER-Диаграмма (диаграммы классов без атрибутов) для всех потоков
-<br> ![none](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/PotokER.png)
-<br> [UML-код диаграммы потоков](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/PotokER.txt)
+<br> ![none](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/1PotokER.png)
+<br> [UML-код диаграммы потоков](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/1PotokER.txt)
 # ER-Диаграмма (диаграммы классов без атрибутов) для всех ролей
 <br> ![none](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/RoleER.png)
 <br> [UML-код диаграммы ролей](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/RolER.txt)
