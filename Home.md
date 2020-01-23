@@ -61,11 +61,11 @@
 
 # Определение числовых показателей для трудозатрат на разработку программных средств
 <br> **Расчет невыровненных функциональных точек**:
-<br> ![none](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/rasschet1.png)
+<br> ![none](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/1rasschet1.png)
 <br> **Определение числовых показателей для трудозатрат на разработку программных средств**:
 
 **Методом FPA/IFPUG**
-<br> ![none](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/FPAIFPUG.png)
+<br> ![none](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/1FPAIFPUG.png)
 Расчеты, выполненные первым методом FPA IFPUG, позволяют оценить сложность требуемых для создания информационной системы программных средств в 28 выровненных функциональных точек, а объем программного кода на языках программирования высокого уровня – 1540 строк кода.
 
 **Методом COCOMO II**
