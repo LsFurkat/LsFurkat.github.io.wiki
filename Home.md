@@ -37,8 +37,8 @@
 [Файл развёрнутой модели](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/Furkat.rsf)
 
 # ER-Диаграмма (диаграммы классов без атрибутов) для всех потоков
-<br> ![none](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/1PotokER.png)
-<br> [UML-код диаграммы потоков](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/1PotokER.txt)
+<br> ![none](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/2PotokER.png)
+<br> [UML-код диаграммы потоков](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/2PotokER.txt)
 # ER-Диаграмма (диаграммы классов без атрибутов) для всех ролей
 <br> ![none](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/RoleER.png)
 <br> [UML-код диаграммы ролей](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/RolER.txt)
@@ -63,11 +63,11 @@
 
 # Определение числовых показателей для трудозатрат на разработку программных средств
 <br> **Расчет невыровненных функциональных точек**:
-<br> ![none](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/1rasschet1.png)
+<br> ![none](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/2rasschet1.png)
 <br> **Определение числовых показателей для трудозатрат на разработку программных средств**:
 
 **Методом FPA/IFPUG**
-<br> ![none](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/1FPAIFPUG.png)
+<br> ![none](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/2FPAIFPUG.png)
 Расчеты, выполненные первым методом FPA IFPUG, позволяют оценить сложность требуемых для создания информационной системы программных средств в 30 выровненных функциональных точек, а объем программного кода на языках программирования высокого уровня – 1650 строк кода.
 
 **Методом COCOMO II**
